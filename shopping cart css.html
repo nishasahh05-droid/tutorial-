@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 
+  <title>Static Shopping Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #343a40;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .cart-container {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    img {
+      width: 80px;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .total-row td {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .button-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: #28a745;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Shopping Cart</h1>
+  </header>
+
+  <div class="cart-container">
+    <table>
+      <tr>
+        <th>Product</th>
+        <th>Image</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Total</th>
+      </tr>
+
+      <tr>
+        <td>Product 1</td>
+        <td><img src="https://via.placeholder.com/100" alt="Product 1"></td>
+        <td>$10.00</td>
+        <td>2</td>
+        <td>$20.00</td>
+      </tr>
+
+      <tr>
+        <td>Product 2</td>
+        <td><img src="https://via.placeholder.com/100" alt="Product 2"></td>
+        <td>$15.00</td>
+        <td>1</td>
+        <td>$15.00</td>
+      </tr>
+
+      <tr>
+        <td>Product 3</td>
+        <td><img src="https://via.placeholder.com/100" alt="Product 3"></td>
+        <td>$25.00</td>
+        <td>3</td>
+        <td>$75.00</td>
+      </tr>
+
+      <tr class="total-row">
+        <td colspan="4" align="right">Grand Total</td>
+        <td>$110.00</td>
+      </tr>
+    </table>
+
+    <div class="button-container">
+      <button>Checkout</button>
+      <button>Continue Shopping</button>
+    </div>
+  </div>
+
+</body>
+</html>
+ 

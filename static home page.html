@@ -1,0 +1,44 @@
+<!-- Save this as index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Static Home Page Using Frames</title>
+</head>
+<frameset rows="20%,80%">
+  <frame name="headerFrame" srcdoc="
+    <!DOCTYPE html>
+    <html>
+    <head><title>Header</title></head>
+    <body style='background-color: #d0e0f0; text-align: center;'>
+      <h1>Welcome to My Static Home Page</h1>
+    </body>
+    </html>
+  ">
+  <frameset cols="25%,75%">
+    <frame name="menuFrame" srcdoc="
+      <!DOCTYPE html>
+      <html>
+      <head><title>Menu</title></head>
+      <body style='background-color: #f0f0f0;'>
+        <h3>Menu</h3>
+        <ul>
+          <li><a href='home.html' target='contentFrame'>Home</a></li>
+          <li><a href='about.html' target='contentFrame'>About</a></li>
+          <li><a href='contact.html' target='contentFrame'>Contact</a></li>
+        </ul>
+      </body>
+      </html>
+    ">
+    <frame name="contentFrame" srcdoc="
+      <!DOCTYPE html>
+      <html>
+      <head><title>Home</title></head>
+      <body>
+        <h2>Welcome to the Content Section</h2>
+        <p>This is a static home page created using HTML frames.</p>
+      </body>
+      </html>
+    ">
+  </frameset>
+</frameset>
+</html>

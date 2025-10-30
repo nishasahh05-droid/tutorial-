@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+
+  <h2 align="center">User Registration Form</h2>
+  <form action="#" method="post" align="center">
+    <table align="center" border="0" cellpadding="10">
+      <tr>
+        <td><label for="fname">First Name:</label></td>
+        <td><input type="text" id="fname" name="fname" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="lname">Last Name:</label></td>
+        <td><input type="text" id="lname" name="lname" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="email">Email:</label></td>
+        <td><input type="email" id="email" name="email" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="password">Password:</label></td>
+        <td><input type="password" id="password" name="password" required></td>
+      </tr>
+
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="dob">Date of Birth:</label></td>
+        <td><input type="date" id="dob" name="dob"></td>
+      </tr>
+
+      <tr>
+        <td><label for="phone">Phone Number:</label></td>
+        <td><input type="tel" id="phone" name="phone"></td>
+      </tr>
+
+      <tr>
+        <td><label for="address">Address:</label></td>
+        <td><textarea id="address" name="address" rows="3" cols="20"></textarea></td>
+      </tr>
+
+      <tr>
+        <td><label for="country">Country:</label></td>
+        <td>
+          <input id="country" name="country">
+            
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cascading CSS Demo (Internal Only)</title>
+  <style>
+    /* Element selector: applies to all paragraphs */
+    p {
+      color: blue;
+    }
+
+    /* Class selector: more specific than element */
+    .highlight {
+      color: green;
+    }
+
+    /* ID selector: most specific */
+    #special {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="highlight">Welcome to Internal CSS Cascading Demo</h1>
+
+  <p>This paragraph is styled using a tag selector (blue).</p>
+
+  <p class="highlight">This paragraph uses a class (green overrides blue).</p>
+
+  <p id="special">This paragraph uses an ID (red overrides all).</p>
+
+</body>
+</html>
